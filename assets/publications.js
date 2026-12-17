@@ -1,12 +1,19 @@
 // Publication list rendered by publications.html (newest first, numbered as in the CV).
-// To add an item: copy a line, give it the next id (e.g. C62 / J18 / P4) and fill in the fields.
+// To add an item: copy a line, give it the next id (e.g. C67 / J18 / P4) and fill in the fields.
 //   type   : "conference" | "journal" | "patent"
 //   abbr   : short label shown in the venue badge, e.g. "NeurIPS 2026"
 //   award  : optional, e.g. "Best Paper Award"
 //   links  : optional, e.g. {"pdf": "https://...", "code": "https://github.com/..."}
+// Lines are shown in this order within each year. From 2027: papers with Hao Xue as last author first,
+// then the rest by his author position (earlier position first).
 // Without links, the page shows a Google Scholar search link for the title.
 window.PUBLICATIONS = [
-  {"id": "C61", "type": "conference", "year": 2026, "title": "TS-Fault: Benchmarking Time Series Forecasters Against Structural Faults", "authors": ["Yuyang Zhao", "Lian Xu", "Hao Miao", "Chenxi Liu", "Hao Xue"], "venue": "43rd IEEE International Conference on Data Engineering", "abbr": "ICDE 2027"},
+  {"id": "C66", "type": "conference", "year": 2027, "title": "CTIA-ODE: Continuous-Time Inter-Variable Attention for Long-Term Time Series Forecasting", "authors": ["Chengyi Pan", "Huangqimei Zheng", "Hao Xue"], "venue": "Fifteenth International Conference on Learning Representations", "abbr": "ICLR 2027"},
+  {"id": "C65", "type": "conference", "year": 2027, "title": "Chain on Demand: Deferred Evidence Organization for Long-Term Conversational Memory", "authors": ["Di Lu", "Zechen Li", "Hao Xue"], "venue": "Fifteenth International Conference on Learning Representations", "abbr": "ICLR 2027"},
+  {"id": "C61", "type": "conference", "year": 2027, "title": "TS-Fault: Benchmarking Time Series Forecasters Against Structural Faults", "authors": ["Yuyang Zhao", "Lian Xu", "Hao Miao", "Chenxi Liu", "Hao Xue"], "venue": "43rd IEEE International Conference on Data Engineering", "abbr": "ICDE 2027"},
+  {"id": "C64", "type": "conference", "year": 2027, "title": "RestoreTS: Explicit Input Restoration for Robust Time-Series Forecasting", "authors": ["Qinglong Lu", "Hao Xue", "Jing Tang"], "venue": "Fifteenth International Conference on Learning Representations", "abbr": "ICLR 2027"},
+  {"id": "C63", "type": "conference", "year": 2027, "title": "Geospatial Vector Geometry as a Native Spatial Modality for Vision-Language Models", "authors": ["Fei Huang", "Boyi Chen", "Hao Xue", "Yang Yue", "Yehong Xu", "Xiaofang Zhou"], "venue": "Fifteenth International Conference on Learning Representations", "abbr": "ICLR 2027"},
+  {"id": "C62", "type": "conference", "year": 2027, "title": "AsyTO: Asymmetric Temporal Operator for Parameter-Efficient Multivariate Time Series Forecasting", "authors": ["Xiachong Lin", "Du Yin", "Hao Xue", "Wen Hu", "Imran Razzak", "Arian Prabowo", "Matthew Amos", "Flora D. Salim"], "venue": "41st AAAI Conference on Artificial Intelligence", "abbr": "AAAI 2027"},
   {"id": "C60", "type": "conference", "year": 2026, "title": "Divide by Question, Conquer by Agent: SPLIT-RAG with Question-Driven Graph Partitioning", "authors": ["Ruiyi Yang", "Hao Xue", "Imran Razzak", "Shirui Pan", "Hakim Hacid", "Flora D. Salim"], "venue": "2026 Conference on Empirical Methods in Natural Language Processing", "abbr": "EMNLP 2026"},
   {"id": "C59", "type": "conference", "year": 2026, "title": "RELOOP: Recursive Retrieval with Multi-Hop Reasoner and Planners for Heterogeneous QA", "authors": ["Ruiyi Yang", "Hao Xue", "Imran Razzak", "Hakim Hacid", "Flora D. Salim"], "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026", "abbr": "EMNLP 2026 Findings"},
   {"id": "C58", "type": "conference", "year": 2026, "title": "Multivariate Time Series Forecasting needs Cross Variable Loss", "authors": ["Kuiye Ding", "Yifan Hu", "Hanchen Wang", "Hao Xue"], "venue": "40th Annual Conference on Neural Information Processing Systems", "abbr": "NeurIPS 2026"},
